@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Kimaya Bodke! 👋
 
-<!--
-**KimayaBodke/Kimayabodke** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | Python Developer
 
-Here are some ideas to get you started:
+I'm a BBA (Computer Applications) graduate interested in Data Analytics, Python Development, and Business Intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy working with data, solving problems, exploring datasets, and creating meaningful visualizations.
+
+### 🛠️ Technical Skills
+
+- **Programming:** Python
+- **Data Analysis:** Pandas, NumPy, EDA
+- **Database:** SQL
+- **Visualization:** Power BI, Matplotlib, Seaborn
+- **Spreadsheet:** Microsoft Excel
+
+### 🎯 Currently Working On
+
+- Building practical Python projects
+- Exploring real-world datasets through EDA
+- Creating interactive Power BI dashboards
+- Improving my SQL and data visualization skills
+
+### 🎓 Education
+
+BBA (Computer Applications)  
+Suryadatta College of Management Information Research & Technology
+
+### 📫 Connect With Me
+
+- LinkedIn: Add your LinkedIn profile URL here
+- GitHub: [My GitHub Profile](https://github.com/KimayaBodke)
+
+---
+
+⭐ Thanks for visiting my profile!
